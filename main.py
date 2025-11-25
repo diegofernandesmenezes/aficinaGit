@@ -1,3 +1,4 @@
+# Exibe uma mensagem simples no console
 def main():
     print("Hello, Git!")
 
